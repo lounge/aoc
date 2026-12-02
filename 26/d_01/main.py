@@ -1,6 +1,9 @@
-import os, sys, re
-from itertools import groupby
 import math
+import os
+import re
+import sys
+from itertools import groupby
+
 
 def q1(list):
     print(list)
@@ -15,7 +18,6 @@ with open(os.path.join(sys.path[0], "input_01.txt"), "r") as file:
         while line := file.readline():
             d = re.findall(r"\d+", line.strip())
             numbers.append(int(d[0]))
-            # print(numbers)
 
 grouped = ([(el, len(list(group))) for el, group in groupby(sorted(numbers))])
 sorted = sorted(grouped, key=lambda student: student[1], reverse=True)
