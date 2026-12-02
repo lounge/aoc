@@ -30,7 +30,6 @@ def calc_steps(chars):
         for p in islice(cycle(pattern), current_idx, None):
             if (p == c and steps > 0):
                 break
-
             steps += 1
 
         current_idx = next_idx
