@@ -7,8 +7,7 @@ with open(os.path.join(sys.path[0], "input_01.txt"), "r") as file:
     numbers = []
 
     while line := file.readline():
-        while line := file.readline():
-            numbers.append(int(line.strip()))
+        numbers.append(int(line.strip()))
 
 grouped = ([(el, len(list(group))) for el, group in groupby(sorted(numbers))])
 sorted = sorted(grouped, key=lambda x: x[1], reverse=True)
